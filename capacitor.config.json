@@ -1,0 +1,9 @@
+{
+  "appId": "com.harumi.warehouse",
+  "appName": "Warehouse Management",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https",
+    "cleartext": true
+  }
+}
